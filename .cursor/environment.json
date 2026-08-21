@@ -1,0 +1,20 @@
+{
+  "name": "BB-Management",
+  "install": "bash scripts/install.sh",
+  "terminals": [
+    {
+      "name": "backend",
+      "command": "bash scripts/dev-backend.sh",
+      "description": "FastAPI backend API on port 8000 (uvicorn --reload)."
+    },
+    {
+      "name": "frontend",
+      "command": "bash scripts/dev-frontend.sh",
+      "description": "Vite dev server for the React UI on port 5173 (proxies /api to backend)."
+    }
+  ],
+  "ports": [
+    { "name": "backend", "port": 8000 },
+    { "name": "frontend", "port": 5173 }
+  ]
+}
